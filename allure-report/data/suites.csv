@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6210","logoLext test","chromium","Wed Dec 17 20:28:55 IST 2025","failed","Wed Dec 17 20:29:01 IST 2025","","reporters\htmlreporters.spec.ts","",""
+"","1900","login test","chromium","Wed Dec 17 20:29:04 IST 2025","passed","Wed Dec 17 20:29:06 IST 2025","","reporters\htmlreporters.spec.ts","",""
+"","1372","title test","chromium","Wed Dec 17 20:29:03 IST 2025","passed","Wed Dec 17 20:29:04 IST 2025","","reporters\htmlreporters.spec.ts","",""
