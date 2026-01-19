@@ -1,47 +1,30 @@
 import { defineConfig, devices } from '@playwright/test';
 
+const isCI = !!process.env.CI;
+
 export default defineConfig({
   testDir: './tests',
   fullyParallel: false,
-  forbidOnly: !!process.env.CI,
-  // retries: process.env.CI ? 2 : 0,
-  // reporter: [ ['html',{open: 'always','outputFolder' : 'html-report'}] ],
-//  // reporter: [['html', { open: 'always', 'outputFolder': 'html-report' }],
-//                           ['list'],
-//                           ['line'],
-//                           ['dot']
-//   ],
-// //reporter: [['html', { open: 'always', 'outputFolder': 'html-report' }],
-                        
-//   ],
-
-reporter: [["line"], ["allure-playwright"]],
-
-//reporter: 'list',
+  forbidOnly: isCI,
   workers: 1,
-  //retry locally
-  retries: 1,
+  retries: isCI ? 2 : 1,
+
+  // 🔹 Clean reporter configuration
+  reporter: isCI
+    ? [['allure-playwright']]                // CI → Allure only
+    : [['line'], ['allure-playwright']],     // Local → Console + Allure
 
   use: {
-    headless: false,
-    //trace: 'on',
+    headless: isCI,                          // CI → headless
     screenshot: 'only-on-failure',
-    //video: 'on',
+    trace: 'on-first-retry',
+    video: 'retain-on-failure',
   },
-
 
   projects: [
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
-    },
-    // {
-    //   name: 'firefox',
-    //   use: { ...devices['Desktop Firefox'] },
-    // },
-    // {
-    //   name: 'webkit',
-    //   use: { ...devices['Desktop Safari'] },
-    // },
+    }
   ],
 });
