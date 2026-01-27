@@ -1,1 +1,0 @@
-getByText('Also known as split')
