@@ -1,0 +1,7 @@
+errorverbose [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+100
+500
+1000
+2000
+1000
+sum of the amount all lapptop is4600
