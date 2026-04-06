@@ -7,7 +7,7 @@ export default defineConfig({
   fullyParallel: false,
   forbidOnly: isCI,
   workers: 1,
-  retries: isCI ? 2 : 1,
+  retries: isCI ? 0 :  0,
 
   // 🔹 Clean reporter configuration
   reporter: isCI

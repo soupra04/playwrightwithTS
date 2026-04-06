@@ -1,0 +1,8 @@
+add to car button locator 1
+Add to Cart button is visible
+Add to Cart button is enabled: true
+Clicked Add to Cart for iPhone
+Number of alerts: 1
+Alert text: Success: You have added iPhone to your shopping cart!×
+Success text count: 1
+Success text: Success: You have added iPhone to your shopping cart!×

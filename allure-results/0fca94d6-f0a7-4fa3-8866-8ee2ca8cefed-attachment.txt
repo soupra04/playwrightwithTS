@@ -1,0 +1,2 @@
+Alert text: Success: You have added iPhone to your shopping cart!×
+Alert text: This product has a minimum quantity of 2

@@ -1,0 +1,4 @@
+Add to Cart button is visible
+Add to Cart button is enabled: true
+Clicked Add to Cart for iPhone
+Number of alerts: 0
