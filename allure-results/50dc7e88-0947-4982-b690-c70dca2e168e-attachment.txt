@@ -1,0 +1,7 @@
+webPage is opened
+page titleInteractive Sign Up
+rows count is 6
+columns count is 4
+async innerText(options) {
+    return await this._frame.innerText(this._selector, { strict: true, ...options });
+  }  this is the cell value of this row and col

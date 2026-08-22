@@ -1,0 +1,3 @@
+dialog typealert
+message : I am a JS Alert
+locator('//button[normalize-space()=\'Click for JS Alert\']')

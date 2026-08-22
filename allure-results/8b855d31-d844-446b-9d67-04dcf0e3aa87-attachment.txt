@@ -1,0 +1,2 @@
+Page title : [object Promise]
+page title[object Promise]

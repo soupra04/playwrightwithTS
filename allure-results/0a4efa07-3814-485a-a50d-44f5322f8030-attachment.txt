@@ -1,0 +1,3 @@
+Page title : New Window
+Page title : The Internet
+Pages length: 2

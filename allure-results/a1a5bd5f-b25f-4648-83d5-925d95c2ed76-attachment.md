@@ -1,0 +1,81 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - heading "Create an account" [level=1] [ref=e3]
+  - paragraph [ref=e4]: Sign up is validated on this page. Duplicate emails are blocked. New members appear in the table below.
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - heading "Sign up" [level=2] [ref=e7]
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - generic [ref=e10]: First name
+          - textbox "First name" [ref=e11]
+        - generic [ref=e13]:
+          - generic [ref=e14]: Last name
+          - textbox "Last name" [ref=e15]
+        - generic [ref=e17]:
+          - generic [ref=e18]: Email
+          - textbox "Email" [ref=e19]
+        - generic [ref=e21]:
+          - generic [ref=e22]: Phone number
+          - textbox "Phone number" [ref=e23]:
+            - /placeholder: e.g. +1 555 123 4567
+        - generic [ref=e25]:
+          - generic [ref=e26]: Username
+          - textbox "Username" [ref=e27]
+        - generic [ref=e29]:
+          - button "Sign up" [ref=e30] [cursor=pointer]
+          - button "Clear" [ref=e31] [cursor=pointer]
+    - generic [ref=e32]:
+      - heading "Members" [level=2] [ref=e33]
+      - generic [ref=e34]:
+        - generic [ref=e35]: 4 rows
+        - button "Remove selected" [ref=e36] [cursor=pointer]
+      - table [ref=e38]:
+        - rowgroup [ref=e39]:
+          - row "Select all rows Username First name Last name" [ref=e40]:
+            - columnheader "Select all rows" [ref=e41]:
+              - checkbox "Select all rows" [ref=e42]
+            - columnheader "Username" [ref=e43]
+            - columnheader "First name" [ref=e44]
+            - columnheader "Last name" [ref=e45]
+        - rowgroup [ref=e46]:
+          - row "Select jdoe jdoe sample Jane Doe" [ref=e47]:
+            - cell "Select jdoe" [ref=e48]:
+              - checkbox "Select jdoe" [ref=e49]
+            - cell "jdoe sample" [ref=e50]:
+              - text: jdoe
+              - generic [ref=e51]: sample
+            - cell "Jane" [ref=e52]
+            - cell "Doe" [ref=e53]
+          - row "Select msmith msmith sample Marcus Smith" [ref=e54]:
+            - cell "Select msmith" [ref=e55]:
+              - checkbox "Select msmith" [ref=e56]
+            - cell "msmith sample" [ref=e57]:
+              - text: msmith
+              - generic [ref=e58]: sample
+            - cell "Marcus" [ref=e59]
+            - cell "Smith" [ref=e60]
+          - row "Select klee klee sample Kim Lee" [ref=e61]:
+            - cell "Select klee" [ref=e62]:
+              - checkbox "Select klee" [ref=e63]
+            - cell "klee sample" [ref=e64]:
+              - text: klee
+              - generic [ref=e65]: sample
+            - cell "Kim" [ref=e66]
+            - cell "Lee" [ref=e67]
+          - row "Select adev adev sample Alex Rivera" [ref=e68]:
+            - cell "Select adev" [ref=e69]:
+              - checkbox "Select adev" [ref=e70]
+            - cell "adev sample" [ref=e71]:
+              - text: adev
+              - generic [ref=e72]: sample
+            - cell "Alex" [ref=e73]
+            - cell "Rivera" [ref=e74]
+  - paragraph [ref=e75]:
+    - strong [ref=e76]: "Note:"
+    - text: A normal website sends welcome email from a server (or a service like SendGrid). This page runs only in your browser, so after a successful sign-up you see a simulated inbox with the same message that would be emailed. Data is stored in
+    - code [ref=e77]: localStorage
+    - text: so duplicate emails persist across refreshes. Removing a sample row hides it until you clear site data.
+```

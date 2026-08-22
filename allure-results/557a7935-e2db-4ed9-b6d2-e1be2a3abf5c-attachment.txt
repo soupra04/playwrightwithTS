@@ -1,0 +1,11 @@
+webPage is opened
+page titleInteractive Sign Up
+rows count is 6
+columns count is 4
+Jane   this is the cell value of this row and col
+coloum valueJane
+coloum valueMarcus
+coloum valueKim
+coloum valueAlex
+coloum valueSoupra
+coloum valueSoupra

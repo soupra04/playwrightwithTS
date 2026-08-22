@@ -1,0 +1,4 @@
+webPage is opened
+page titleInteractive Sign Up
+rows count is 6
+columns count is 4

@@ -1,0 +1,262 @@
+# Page snapshot
+
+```yaml
+- generic:
+  - generic [ref=e1]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - img "Logo" [ref=e6]
+          - generic [ref=e7]: Examples
+        - button "Toggle sidebar" [ref=e9] [cursor=pointer]:
+          - img "Toggle sidebar" [ref=e10]
+      - generic [ref=e12]:
+        - heading "Full page Full page" [level=2] [ref=e13]:
+          - generic [ref=e14]:
+            - img "Full page" [ref=e15]
+            - generic [ref=e16]: Full page
+        - list [ref=e18]:
+          - listitem [ref=e19]:
+            - button "Collection" [ref=e20] [cursor=pointer]:
+              - generic [ref=e22]: Collection
+          - listitem [ref=e23]:
+            - button "Product detail page" [ref=e24] [cursor=pointer]:
+              - generic [ref=e26]: Product detail page
+          - listitem [ref=e27]:
+            - button "Blog post" [ref=e28] [cursor=pointer]:
+              - generic [ref=e30]: Blog post
+        - heading "Embedded Embedded" [level=2] [ref=e31]:
+          - generic [ref=e32]:
+            - img "Embedded" [ref=e33]
+            - generic [ref=e34]: Embedded
+        - list [ref=e36]:
+          - listitem [ref=e37]:
+            - button "Product details page" [ref=e38] [cursor=pointer]:
+              - generic [ref=e40]: Product details page
+          - listitem [ref=e41]:
+            - button "Product link" [ref=e42] [cursor=pointer]:
+              - generic [ref=e44]: Product link
+          - listitem [ref=e45]:
+            - button "Product card" [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: Product card
+          - listitem [ref=e49]:
+            - button "Collection" [ref=e50] [cursor=pointer]:
+              - generic [ref=e52]: Collection
+        - heading "Customizations Customizations" [level=2] [ref=e53]:
+          - generic [ref=e54]:
+            - img "Customizations" [ref=e55]
+            - generic [ref=e56]: Customizations
+        - list [ref=e58]:
+          - listitem [ref=e59]:
+            - button "In-cart discovery" [ref=e60] [cursor=pointer]:
+              - generic [ref=e62]: In-cart discovery
+          - listitem [ref=e63]:
+            - button "Variant selector CSS" [ref=e64] [cursor=pointer]:
+              - generic [ref=e66]: Variant selector CSS
+          - listitem [ref=e67]:
+            - button "Account sign-in" [ref=e68] [cursor=pointer]:
+              - generic [ref=e70]: Account sign-in
+      - link "Get LLM instructions Pop out" [ref=e72] [cursor=pointer]:
+        - /url: /llms.txt
+        - heading "Get LLM instructions Pop out" [level=2] [ref=e73]:
+          - generic [ref=e75]: Get LLM instructions
+          - img "Pop out" [ref=e76]
+    - main [ref=e77]:
+      - generic [ref=e80]:
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - generic [ref=e83] [cursor=pointer]:
+              - text: Collection
+              - generic [ref=e84]: ▼
+            - generic [ref=e85] [cursor=pointer]: This example shows a collection page with multiple products in a grid layout. Customers can click on a product card to open a product details dialog or click "Quick Add" to add the product to their cart.
+          - generic [ref=e88]:
+            - code [ref=e92]:
+              - generic [ref=e93]:
+                - generic [ref=e95]:
+                  - generic [ref=e96]:
+                    - generic [ref=e98] [cursor=pointer]: 
+                    - generic [ref=e99]: "1"
+                  - generic [ref=e101]: "2"
+                  - generic [ref=e105]: "3"
+                  - generic [ref=e107]: "4"
+                  - generic [ref=e109]: "5"
+                  - generic [ref=e112]: "6"
+                  - generic [ref=e115]: "7"
+                  - generic [ref=e118]: "8"
+                  - generic [ref=e120]: "9"
+                  - generic [ref=e121]:
+                    - generic [ref=e122] [cursor=pointer]: 
+                    - generic [ref=e123]: "10"
+                  - generic [ref=e124]:
+                    - generic [ref=e125] [cursor=pointer]: 
+                    - generic [ref=e126]: "11"
+                  - generic [ref=e127]:
+                    - generic [ref=e128] [cursor=pointer]: 
+                    - generic [ref=e129]: "12"
+                  - generic [ref=e131]: "13"
+                  - generic [ref=e136]: "14"
+                  - generic [ref=e137]:
+                    - generic [ref=e138] [cursor=pointer]: 
+                    - generic [ref=e139]: "15"
+                  - generic [ref=e141]:
+                    - generic [ref=e142] [cursor=pointer]: 
+                    - generic [ref=e143]: "16"
+                  - generic [ref=e144]:
+                    - generic [ref=e145] [cursor=pointer]: 
+                    - generic [ref=e146]: "17"
+                  - generic [ref=e148]: "18"
+                - generic [ref=e217]:
+                  - generic [ref=e219]: <link
+                  - generic [ref=e221]: href="https://fonts.googleapis.com/css2?
+                  - generic [ref=e223]: family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;
+                  - generic [ref=e225]: 1,9..40,100..1000&display=swap"
+                  - generic [ref=e227]: rel="stylesheet"
+                  - generic [ref=e229]: />
+                  - generic [ref=e231]: <script type="module" src="https://cdn.shopify.
+                  - generic [ref=e233]: com/storefront/web-components.js"></script>
+                  - generic [ref=e235]: <!-- Provide the token and set the market context
+                  - generic [ref=e237]: "-->"
+                  - generic [ref=e239]: <shopify-store store-domain="mock.shop"
+                  - generic [ref=e241]: country="US" language="en"></shopify-store>
+                  - generic [ref=e244]: <!-- Navigation -->
+                  - generic [ref=e246]: <div class="navigation-layout">
+                  - generic [ref=e248]: <div class="navigation">
+                  - generic [ref=e250]: <div class="navigation__title">
+                  - generic [ref=e252]: <span
+                  - generic [ref=e254]: class="navigation__title-bold">MOCK<span
+                  - generic [ref=e256]: class="navigation__title-light">SHOP</
+                  - generic [ref=e258]: span></span>
+                  - generic [ref=e260]: </div>
+                  - generic [ref=e262]: <a onclick="document.querySelector
+                  - generic [ref=e264]: ('shopify-cart').showModal()"
+                  - generic [ref=e266]: "><div class=\"navigation__view-cart\">"
+                  - generic [ref=e268]: <shopify-context type="cart"
+                  - generic [ref=e270]: "><template><shopify-data query=\"cart."
+                - textbox "Editor content" [active] [ref=e273]: <link hre
+            - generic [ref=e274]:
+              - button "Prettify" [ref=e275] [cursor=pointer]:
+                - img "Editor button icon" [ref=e276]
+                - generic [ref=e277]: Prettify
+              - button "Copy" [ref=e278] [cursor=pointer]:
+                - img "Editor button icon" [ref=e279]
+                - generic [ref=e280]: Copy
+        - generic [ref=e281]:
+          - generic [ref=e282]:
+            - button "Share URL" [ref=e284] [cursor=pointer]:
+              - img "Editor button icon" [ref=e285]
+              - generic [ref=e286]: Share URL
+            - generic [ref=e287]:
+              - button "Expand preview" [ref=e288] [cursor=pointer]:
+                - img "Expand preview" [ref=e289]
+              - button "Open preview in new tab" [ref=e290] [cursor=pointer]:
+                - img "Open preview in new tab" [ref=e291]
+          - iframe [ref=e295]:
+            - generic [ref=f1e2]:
+              - generic [ref=f1e4]:
+                - generic [ref=f1e6]: MOCKSHOP
+                - generic [ref=f1e9] [cursor=pointer]: View Cart
+              - generic [ref=f1e12]:
+                - heading "Accessories" [level=1] [ref=f1e13]
+                - heading "Enhance Your Style with Our Curated Collection" [level=2] [ref=f1e14]
+              - generic [ref=f1e18]:
+                - generic [ref=f1e19] [cursor=pointer]:
+                  - generic [ref=f1e20]:
+                    - button "Quick Add" [ref=f1e21]:
+                      - generic: Quick Add
+                    - img [ref=f1e24]
+                  - generic [ref=f1e26]:
+                    - generic [ref=f1e27]:
+                      - paragraph [ref=f1e28]: Apparel & Accessories
+                      - heading "High Top Sneakers" [level=3] [ref=f1e29]:
+                        - generic [ref=f1e30]: High Top Sneakers
+                    - paragraph [ref=f1e31]: CA$180.00
+                - generic [ref=f1e32] [cursor=pointer]:
+                  - generic [ref=f1e33]:
+                    - button "Quick Add" [ref=f1e34]:
+                      - generic: Quick Add
+                    - img [ref=f1e37]
+                  - generic [ref=f1e39]:
+                    - generic [ref=f1e40]:
+                      - paragraph [ref=f1e41]: Apparel & Accessories
+                      - heading "Canvas Sneakers" [level=3] [ref=f1e42]:
+                        - generic [ref=f1e43]: Canvas Sneakers
+                    - paragraph [ref=f1e44]: CA$40.00
+                - generic [ref=f1e45] [cursor=pointer]:
+                  - generic [ref=f1e46]:
+                    - button "Quick Add" [ref=f1e47]:
+                      - generic: Quick Add
+                    - img [ref=f1e50]
+                  - generic [ref=f1e52]:
+                    - generic [ref=f1e53]:
+                      - paragraph [ref=f1e54]: Apparel & Accessories
+                      - heading "White Leather Sneakers" [level=3] [ref=f1e55]:
+                        - generic [ref=f1e56]: White Leather Sneakers
+                    - paragraph [ref=f1e57]: CA$90.00
+                - generic [ref=f1e58] [cursor=pointer]:
+                  - generic [ref=f1e59]:
+                    - button "Quick Add" [ref=f1e60]:
+                      - generic: Quick Add
+                    - img [ref=f1e63]
+                  - generic [ref=f1e65]:
+                    - generic [ref=f1e66]:
+                      - paragraph [ref=f1e67]: Apparel & Accessories
+                      - heading "Frontpack" [level=3] [ref=f1e68]:
+                        - generic [ref=f1e69]: Frontpack
+                    - paragraph [ref=f1e70]: CA$200.00
+                - generic [ref=f1e71] [cursor=pointer]:
+                  - generic [ref=f1e72]:
+                    - button "Quick Add" [ref=f1e73]:
+                      - generic: Quick Add
+                    - img [ref=f1e76]
+                  - generic [ref=f1e78]:
+                    - generic [ref=f1e79]:
+                      - paragraph [ref=f1e80]: Apparel & Accessories
+                      - heading "Slides" [level=3] [ref=f1e81]:
+                        - generic [ref=f1e82]: Slides
+                    - paragraph [ref=f1e83]: CA$25.00
+                - generic [ref=f1e84] [cursor=pointer]:
+                  - generic [ref=f1e85]:
+                    - button "Quick Add" [ref=f1e86]:
+                      - generic: Quick Add
+                    - img [ref=f1e89]
+                  - generic [ref=f1e91]:
+                    - generic [ref=f1e92]:
+                      - paragraph [ref=f1e93]: Apparel & Accessories
+                      - heading "Black Sunnies" [level=3] [ref=f1e94]:
+                        - generic [ref=f1e95]: Black Sunnies
+                    - paragraph [ref=f1e96]: CA$50.00
+                - generic [ref=f1e97] [cursor=pointer]:
+                  - generic [ref=f1e98]:
+                    - button "Quick Add" [ref=f1e99]:
+                      - generic: Quick Add
+                    - img [ref=f1e102]
+                  - generic [ref=f1e104]:
+                    - generic [ref=f1e105]:
+                      - paragraph [ref=f1e106]: Apparel & Accessories
+                      - heading "Gray Leather Sneakers" [level=3] [ref=f1e107]:
+                        - generic [ref=f1e108]: Gray Leather Sneakers
+                    - paragraph [ref=f1e109]: CA$1,000.00
+                - generic [ref=f1e110]:
+                  - img [ref=f1e114]
+                  - generic [ref=f1e116]:
+                    - generic [ref=f1e117]:
+                      - paragraph [ref=f1e118]: Apparel & Accessories
+                      - heading "Clear Sunnies" [level=3] [ref=f1e119]:
+                        - generic [ref=f1e120]: Clear Sunnies
+                    - paragraph [ref=f1e121]: CA$25.00
+                  - text: Sold out
+                - generic [ref=f1e122] [cursor=pointer]:
+                  - generic [ref=f1e123]:
+                    - button "Quick Add" [ref=f1e124]:
+                      - generic: Quick Add
+                    - img [ref=f1e127]
+                  - generic [ref=f1e129]:
+                    - generic [ref=f1e130]:
+                      - paragraph [ref=f1e131]: Apparel & Accessories
+                      - heading "Gray Runners" [level=3] [ref=f1e132]:
+                        - generic [ref=f1e133]: Gray Runners
+                    - paragraph [ref=f1e134]: CA$30.00
+  - generic [ref=e296]:
+    - alert
+    - alert
+```

@@ -1,0 +1,3 @@
+ test written : You entered: K
+ test written : You entered: BACK_SPACE
+ test written : You entered: A

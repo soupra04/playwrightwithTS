@@ -1,0 +1,7 @@
+webPage is opened
+locator of the page is 
+f name is written
+l name is written
+email is written
+phone number is written
+username is written

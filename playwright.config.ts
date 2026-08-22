@@ -4,9 +4,9 @@ const isCI = !!process.env.CI;
 
 export default defineConfig({
   testDir: './tests',
-  fullyParallel: false,
+  fullyParallel: true,
   forbidOnly: isCI,
-  workers: 1,
+  workers: process.env.CI ? 1 : 2,
   retries: isCI ? 0 :  0,
 
   // 🔹 Clean reporter configuration
@@ -19,6 +19,10 @@ export default defineConfig({
     screenshot: 'only-on-failure',
     trace: 'on-first-retry',
     video: 'retain-on-failure',
+    launchOptions : {
+      slowMo : 500
+    },
+    baseURL : process.env.Base_URl
   },
 
   projects: [

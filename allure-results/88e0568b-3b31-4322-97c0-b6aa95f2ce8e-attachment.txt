@@ -1,0 +1,19 @@
+webPage is opened
+page titleInteractive Sign Up
+rows count is 6
+columns count is 4
+jdoesample
+Jane
+Doe
+msmithsample
+Marcus
+Smith
+kleesample
+Kim
+Lee
+adevsample
+Alex
+Rivera
+soupraexsigned up
+Soupra
+Maity

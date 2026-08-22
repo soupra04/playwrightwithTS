@@ -1,0 +1,5 @@
+webPage is opened
+page titleInteractive Sign Up
+rows count is 6
+columns count is 4
+Kim   this is the cell value of this row and col

@@ -1,0 +1,3 @@
+webPage is opened
+page titleInteractive Sign Up
+ sign up button is clicked

@@ -1,0 +1,17 @@
+webPage is opened
+page titleInteractive Sign Up
+jdoesample
+Jane
+Doe
+msmithsample
+Marcus
+Smith
+kleesample
+Kim
+Lee
+adevsample
+Alex
+Rivera
+soupraexsigned up
+Soupra
+Maity
